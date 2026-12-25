@@ -1,0 +1,5 @@
+{"prueba":1,"fecha":"2026-12-25","pregunta":"¿la tabla cerrada lee la parte reservada de la carta del 3 de octubre?",
+"prediccion":"parecido >= 0.65 y al menos 0.25 por encima de la mejor de 200 tablas barajadas",
+"refuta":"parecido < 0.50 o menos de 0.10 por encima de las barajadas; entre medias, dudoso",
+"advertencia":"quien hizo la tabla ya habia copiado el castellano de la reserva (f. 601v); la tabla se cerro sin usarlo ni alinear la reserva",
+"tabla_sha256":"cf777e7bd65dc5966c2d3fb778185805b533841d3fdfc8551132460457901d68","prueba_sha256":"6bebaf6e2b795d70fe26f4afb5283cb9fb0654811821871fa86cf98eb76c07ba","carta3_sha256":"09553bbc51998224813c14ad03ce0c1d5e0145bb1bbc98876ce1ba81bffb6836"}

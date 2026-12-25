@@ -1,0 +1,6 @@
+datos/
+CLAUDE.md
+borradores/
+__pycache__/
+.DS_Store
+._*
