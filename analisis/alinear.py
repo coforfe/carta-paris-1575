@@ -4,13 +4,14 @@ import sys, re, math, json, unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
 R=Path(sys.argv[1]).resolve()
+V='1'  # versión de la transcripción
 def norma(t):
     t=re.sub(r'\[\?\]','',t).lower().replace('ç','c'); t=re.sub(r'v\. alta','vuestraalteza',t); t=t.replace('u ','ü ') if False else t
     t=''.join(c for c in unicodedata.normalize('NFD',t) if c.isalnum())
     return t.replace('v','u').replace('y','i').replace('h','')
 def signos(n, reserva=False):
     out=[]; dentro=True
-    for l in open(R/f'resultados/transcripcion_v1_carta{n}.txt'):
+    for l in open(R/f'resultados/transcripcion_v{V}_carta{n}.txt'):
         if 'reserva ---' in l: dentro=False; continue
         if l[0]=='#': continue
         if n==3 and dentro==reserva: continue

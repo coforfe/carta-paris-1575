@@ -40,10 +40,28 @@ transcripción de la época. Se ha sacado la clave de una parte de esa segunda c
 márgenes cortados, los errores de lectura de signos y las libertades del copista de 1575. La carta del 2 no tiene texto antiguo con que cotejarla: su apoyo es que la
 misma clave da en ella castellano seguido.
 
+## Repaso y tabla v2 (2026-12-25)
+
+Hecho con la clave a la vista: es edición, no una prueba nueva. La v1 de la transcripción y la tabla sellada no se han tocado.
+
+- **Tres signos que se confundían (comprobado en la carta del 3, con el texto de la época):** «o» con raya a la derecha = an («Juan», «andamientos»); «o» abierta por arriba = das, dos
+  («prestadas», «todos los»); «o» sin raya = mas («ni mas ni menos»). Igual con la D: con trazo cruzado, car; sin él, cha, che, cho («muchas», «anoche»).
+- **Las palabras numeradas van por orden alfabético.** Con las once cuyo valor da el texto de la época no hay ninguna excepción:
+
+| Serie | Conocidas por el texto de la época | Deducidas después |
+|:---|:---|:---|
+| Número sin raya | 45 armada, 49 assi, 53 aunque | 25 agora (?), 27 Alemania, 40 aqui |
+| Raya encima | 12 como, 58 dicho, 72 duque | 48 daño, 57 despues (?), 64 Dios |
+| Raya y un 2 | 54 Genova | 41 Francia, 57 hay (?), 67 hazia |
+| Raya y una o | 45 muy, 81 para, 82 para que, 83 parte | 20 madre, 89 pero (?) |
+
+- **Rey, Reyna, reyno** son `mi`, `mo`, `mu`. La primera la da el texto de la época; las otras dos, el sentido.
+- **Control:** la tabla v2 da 0,86 de parecido en la parte que fue reserva (la sellada, 0,84). No es prueba independiente: ese texto ya estaba visto.
+- **89 = «pero» tiene un problema:** en la carta del 3 el copista de la época puso ahí «y», no «pero».
+
 ## Estado
 
-- **Comprobado:** la clave; que la carta del 2 usa el mismo sistema (93,5 % de sus signos están en la del 3).
-- **Inferido:** los trozos entre corchetes de `lectura_provisional.md`.
-- **Correcciones vistas después de sellar** (van en una tabla v2, no en la sellada): `tt+` = er, no «te»; la serie de `D` son dos signos, uno car/cor y otro cha/che/cho; `v-`
-  es s?s (sos, sus, sas); hay un signo parecido a una «v» abierta o a `o-'` que vale das/dos y se ha confundido con otros; `6.s` = gui.
-- **Falta:** repasar los signos; leer `mo`, `[20o]`, `mu`, `uf`, `40`, `27`, `[41^]`, `[48]`, `[57]`, `[57^]`, `[64]`, `[67^]`, `[89o]`; revisión por una persona experta.
+- **Comprobado:** la clave, y que la carta del 2 usa el mismo sistema (93,5 % de sus signos están en la del 3).
+- **Inferido:** lo que va en cursiva o entre corchetes en `lectura_carta_1575.md`.
+- **Dudoso:** `[57]`, `[57^]`, `[89o]`, `25`, `49+`, `uf` (¿Venecia?), `M+-`.
+- **Falta:** una segunda lectura independiente de los signos y la revisión de una persona experta. No se ha encontrado ninguna lectura anterior (ver `CLAUDE.md`).
