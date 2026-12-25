@@ -25,7 +25,7 @@ transcripción de la época. Se ha sacado la clave de una parte de esa segunda c
 - **Semilla:** 20290001
 - **Orden:** `python3 -I analisis/prueba_reserva.py . comprobar`
 - **Resultados:** `resultados/prueba1_reserva_comprobar.json`
-- **Predicción sellada:** `resultados/prueba1_prediccion.json`, commit local `8bf5a8f`
+- **Predicción sellada:** `resultados/prueba1_prediccion.json`, commit `8bf5a8f`
 
 **Antes de mirar.** Parecido de 0,65 o más, y al menos 0,25 por encima de la mejor de 200 tablas barajadas. Se refutaba por debajo de 0,50.
 
@@ -64,4 +64,16 @@ Hecho con la clave a la vista: es edición, no una prueba nueva. La v1 de la tra
 - **Comprobado:** la clave, y que la carta del 2 usa el mismo sistema (93,5 % de sus signos están en la del 3).
 - **Inferido:** lo que va en cursiva o entre corchetes en `lectura_carta_1575.md`.
 - **Dudoso:** `[57]`, `[57^]`, `[89o]`, `25`, `49+`, `uf` (¿Venecia?), `M+-`.
-- **Falta:** una segunda lectura independiente de los signos y la revisión de una persona experta. No se ha encontrado ninguna lectura anterior (ver `CLAUDE.md`).
+- **Falta:** una segunda lectura independiente de los signos y la revisión de una persona experta. No se ha encontrado ninguna lectura anterior (apartado siguiente).
+
+## Lecturas anteriores (buscadas el 2026-12-25)
+
+- **Comprobado:** ninguna de las dos cartas está en los dos volúmenes de A. Pacini, *Fonti spagnole sulla crisi genovese del 1575-1576* (2020). Se buscó en los encabezados, por
+  fecha y por las palabras de su comienzo. Control: la carta de Zúñiga del 13 de agosto de 1575 sí sale.
+- **Inferido:** tampoco está en la *Colección de documentos inéditos*, tomo 28: el buscador de archive.org no la da, pero ese buscador falla a veces.
+- **NO VERIFICADO:** otras ediciones y los archivos. Por eso se dice «no hemos encontrado ninguna», no «es inédita».
+
+## Autor, fecha y destinatario
+
+- **Comprobado:** la hoja lleva la firma de don Diego de Çúñiga y la fecha, 2 de octubre de 1575.
+- **Inferido:** «Vuestra Alteza» es don Juan de Austria, por el tomo en que está la carta. «París» queda tapado por el margen.

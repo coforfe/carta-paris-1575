@@ -29,7 +29,7 @@ hecha por la boca lo que tiene en el coraçon, que esta apassi[ona]dissimo, pare
 *aqui* bulle sobre este par[ticu]lar, entiendo que si se toma aquello de veras se podra po[n]er en e[xe]cucion primero que lo de *aqui* se componga. *Dios* lo haga como pu[ede], y yo se
 lo suplico.
 
-Guarde nuestro señor y prospere la serenissima persona y estado de V. Alteza con la vida que sus servidores desseamos. De Paris, a 2 de octubre 1575.
+Guarde nuestro señor y prospere la serenissima pers[ona] y estado de V. Alteza con la vida que sus servidores desseamos. De [Paris], a 2 de octubre 1575.
 
 ## Notas
 
