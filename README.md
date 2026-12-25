@@ -24,6 +24,7 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 - **The system is very regular:** the sign gives the consonant and a mark gives the vowel. There are also nulls, and words written as a number.
 - **The key works on text that was not used to make it.** On the passage set aside from the letter of 3 October, the reading is 84% similar to the period transcription. 65% was required, and the best of 200 shuffled keys reached 28% (test 1).
 - **The letter of the 2nd uses the same system.** 93.5% of its signs also occur in the letter of the 3rd.
+- **The next day's letter supports it.** According to the transcription of 1575, on 3 October Zúñiga reports that "last night" Marshal Memoransi (Montmorency) left the Bastille and that the others held on Alençon's account were released: just what Alençon asks for in the letter of the 2nd.
 - **The numbered words run in Spanish alphabetical order:** 12 *como*, 58 *dicho*, 72 *duque*. The eleven confirmed by the period transcription all obey it.
 
 ### What we do not know
@@ -161,6 +162,17 @@ With notes on the names: [reading in English](lectura_carta_1575.en.md) · [in S
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below, as they were written.*
+
+---
+
+### One sign corrected, and support from the period · 25 December 2026
+
+![Part of the letter with the value of each sign below: Saverna sin que el duque de](docs/img/sin_que_el_duque.jpg)
+
+*Folio 597r, end of line 3: "…Saverna sin que el duque de…" (Saverne without the Duke of). In red, the value of each sign; the duke's name is hidden by the margin. Photo: Biblioteca Nacional de España, Mss/783, CC BY 4.0; cropped, with the values added.*
+
+- **One sign of the transcription is corrected:** the one that stands for "si" in "sin que" has one dot, not two. The reading already had it right; the key and the test do not change.
+- **The letter of the 3rd confirms part of what was read:** it reports the release of Montmorency and the other prisoners (f. 601v). That supports the content; it does not test each sign.
 
 ---
 

@@ -24,6 +24,7 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 - **El sistema es muy regular:** el signo da la consonante y una marca da la vocal. Hay además signos nulos y palabras escritas con un número.
 - **La clave funciona en texto que no se usó para hacerla.** En el trozo reservado de la carta del 3 de octubre, lo leído se parece un 84 % a la transcripción de la época. Se pedía el 65 %, y la mejor de 200 claves barajadas llegó al 28 % (prueba 1).
 - **La carta del 2 usa el mismo sistema.** El 93,5 % de sus signos aparece también en la del 3.
+- **La carta del día siguiente la apoya.** Según la transcripción de 1575, el 3 de octubre Zúñiga cuenta que «anoche» salió de la Bastida el mariscal Memoransi y que soltaron a los demás presos por Alençon: justo lo que este pedía en la carta del 2.
 - **Las palabras numeradas van por orden alfabético:** 12 *como*, 58 *dicho*, 72 *duque*. Las once que confirma la transcripción de la época lo cumplen.
 
 ### Lo que no sabemos
@@ -161,6 +162,17 @@ Con notas sobre los nombres: [lectura en español](lectura_carta_1575.md) · [en
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Un signo corregido y un apoyo de la época · 25 de diciembre de 2026
+
+![Trozo de la carta con el valor de cada signo debajo: Saverna sin que el duque de](docs/img/sin_que_el_duque.jpg)
+
+*Folio 597r, final de la línea 3: «…Saverna sin que el duque de…». En rojo, lo que vale cada signo; el nombre del duque queda bajo el margen. Foto: Biblioteca Nacional de España, Mss/783, CC BY 4.0; recortada y con los valores añadidos.*
+
+- **Se corrige un signo de la transcripción:** el que vale «si» en «sin que» lleva un punto, no dos. La lectura ya lo traía bien; la clave y la prueba no cambian.
+- **La carta del día 3 confirma parte de lo leído:** cuenta la salida de Memoransi y de los demás presos (f. 601v). Es un apoyo de contenido, no una prueba de cada signo.
 
 ---
 

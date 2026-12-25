@@ -1,7 +1,7 @@
 # Carta del 2 de octubre de 1575, f. 597r-v. Reglas: analisis/protocolo_transcripcion.md. Lector: Claude. v2: correcciones de analisis/transcripcion_v2.py, hechas ya con la clave a la vista.
 597r.1 {A los 26 del passado escriui a V. Alta} 4b b+ [57^]/
 597r.2 v+ b+ p_b Ub 3. 4 9' f' 16b d b+ d+ Es 2 e' f' 2 o+ 4' c' h' 8+ 27 [81o] o?/
-597r.3 40 o+ [41^] v: s' 2 a' 20' 8b #b p_' 3b 2 e' 18' d 8+ d' f+ c 2' d: 2 b+ Y+ [72] 8+
+597r.3 40 o+ [41^] v: s' 2 a' 20' 8b #b p_' 3b 2 e' 18' d 8+ d' f+ c 2' d. 2 b+ Y+ [72] 8+
 597r.4 d+ 4b s' h' ab 8. 8b v+ eb c f' c x 25 2: 8. H+ 2 b+ p_b o-' 8' d. 6.s o+
 597r.5 #b f+ c d. p_+ ab 8-. o- s' H+ c Y' 6s 2 [48]
 597r.6 4' mo [20o] 7s r o+ d+ 6.s 3. o+ eb 8+ ds s. Eb Y+ 8+ o- 4+ 2 9b 2 [67^] n+_ d x/
