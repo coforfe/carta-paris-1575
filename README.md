@@ -2,6 +2,8 @@
 
 **English** · [Español](README.es.md)
 
+**Part of the series [Letters in cipher, 1530-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.md).** It gathers all the letters in historical order, with [the context and the people of this one](https://github.com/coforfe/cartas-cifradas/blob/main/README.md#carta-1575-paris).
+
 > **Status: the key has been found and the letter reads as continuous text.** It was drawn from another letter by the same author, which survives with a transcription of the time, and tested on a passage that had been set aside. Seven doubtful signs remain, along with what the margin hides. It still needs review by a human expert. [The reading is here](lectura_carta_1575.en.md).
 
 **Go to:** [What it says](#what-the-letter-says-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What comes next](#what-comes-next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
