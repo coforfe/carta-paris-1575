@@ -6,7 +6,7 @@
 
 > **Estado: la clave está encontrada y la carta se lee de corrido.** Se sacó de otra carta del mismo autor, que conserva una transcripción de la época, y se comprobó en un trozo guardado aparte. Quedan siete signos dudosos y lo que tapa el margen. Falta que la revise una persona experta. [Aquí está la lectura](lectura_carta_1575.md).
 
-**Ir a:** [Qué dice](#qué-dice-la-carta-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
+**Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dice](#qué-dice-la-carta-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
 
@@ -36,6 +36,53 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 - **Cuánto falla la transcripción.** La hizo y la repasó el mismo lector, un modelo de Claude.
 
 Es un proyecto hermano de las cartas de Londres de [1687](https://github.com/coforfe/carta-londres-1687) y [1624](https://github.com/coforfe/carta-londres-1624), las [pruebas del manuscrito Voynich](https://github.com/coforfe/voynich-decipherment-tests) y el [Libro Mudo del Sacromonte](https://github.com/coforfe/libro-mudo-sacromonte).
+
+<!-- contexto -->
+## Contexto histórico y personajes
+
+**Por qué se escribió.** Francia vivía su quinta guerra de religión. En septiembre, el duque de Alençon, hermano menor del rey Enrique III, había huido de la corte y se había puesto al frente de los descontentos. Mientras, entraban tropas desde Alemania.
+
+**Qué preocupaba.** Que la reina madre reconciliara a sus hijos con un acuerdo dañino para Felipe II. Con Francia en paz, su rey podría intervenir en Génova, que era vital para España. «El nombre de concierto me da pena, y no pequeña», escribe Zúñiga. La tregua llegó en noviembre.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Retrato de Don Juan de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_de_Austria">Don Juan de Austria</a></b><br>recibe la carta</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Catarina_de%27_Medici_Uffizi.jpg"><img src="docs/img/retratos/1575_paris_catalina_de_medicis.jpg" width="110" alt="Retrato de Catalina de Médicis"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Catalina_de_M%C3%A9dici">Catalina de Médicis</a></b><br>la reina madre, años antes</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Quesnel_Henry_III_of_France_in_Polish_hat.jpg"><img src="docs/img/retratos/1575_paris_enrique_iii.jpg" width="110" alt="Retrato de Enrique III"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Enrique_III_de_Francia">Enrique III</a></b><br>rey de Francia</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fd%27Alen%C3%A7on.jpg"><img src="docs/img/retratos/1575_paris_duque_de_alencon.jpg" width="110" alt="Retrato de El duque de Alençon"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francisco_de_Anjou">El duque de Alençon</a></b><br>el hermano rebelde</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Clouet-montmorencyfran%C3%A7ois.jpg"><img src="docs/img/retratos/1575_paris_mariscal_de_montmorency.jpg" width="110" alt="Retrato de El mariscal de Montmorency"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francisco_de_Montmorency">El mariscal de Montmorency</a></b><br>preso</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Birague-Ren%C3%A9.jpg"><img src="docs/img/retratos/1575_paris_birague.jpg" width="110" alt="Retrato de Birague"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Ren%C3%A9_de_Birague">Birague</a></b><br>consejero</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Albert-de-Gondi.jpg"><img src="docs/img/retratos/1575_paris_retz.jpg" width="110" alt="Retrato de Retz"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Albert_de_Gondi">Retz</a></b><br>consejero</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Philippe_Hurault_de_Cheverny_-_ch%C3%A2teau_de_Beauregard.jpg"><img src="docs/img/retratos/1575_paris_cheverny.jpg" width="110" alt="Retrato de Cheverny"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philippe_Hurault_de_Cheverny">Cheverny</a></b><br>consejero</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **Diego de Zúñiga**, embajador de Felipe II en Francia. No es el Zúñiga de la carta de Roma.
+- *Recibe:* **[don Juan de Austria](https://es.wikipedia.org/wiki/Juan_de_Austria)**.
+- *Se menciona a:* **[Catalina de Médicis](https://es.wikipedia.org/wiki/Catalina_de_M%C3%A9dici)**, la reina madre; el **[duque de Alençon](https://es.wikipedia.org/wiki/Francisco_de_Anjou)**; **[Enrique III](https://es.wikipedia.org/wiki/Enrique_III_de_Francia)**; el **[mariscal de Montmorency](https://es.wikipedia.org/wiki/Francisco_de_Montmorency)**, preso por apoyar a Alençon; y los consejeros que Alençon quiere echar: **[Birague](https://en.wikipedia.org/wiki/Ren%C3%A9_de_Birague)** (en inglés), **[Retz](https://en.wikipedia.org/wiki/Albert_de_Gondi)** (en inglés) y **[Cheverny](https://en.wikipedia.org/wiki/Philippe_Hurault_de_Cheverny)** (en inglés).
+
+*Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
+
+<details><summary><b>Retratos: autores, fechas y licencias</b></summary>
+
+Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.
+
+- **Don Juan de Austria:** Alonso Sánchez Coello, 1567. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg)
+- **Catalina de Médicis:** atribuido a Germain Le Mannier, 1547-1559. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Catarina_de%27_Medici_Uffizi.jpg)
+- **Enrique III:** atribuido a Étienne Dumonstier, hacia 1580-1586. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quesnel_Henry_III_of_France_in_Polish_hat.jpg)
+- **El duque de Alençon:** anónimo, 1572. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fd%27Alen%C3%A7on.jpg)
+- **El mariscal de Montmorency:** escuela de François Clouet, hacia 1557. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Clouet-montmorencyfran%C3%A7ois.jpg)
+- **Birague:** anónimo, siglo XVIII. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Birague-Ren%C3%A9.jpg)
+- **Retz:** Jean de Court, segunda mitad del siglo XVI. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Albert-de-Gondi.jpg)
+- **Cheverny:** anónimo francés, siglo XVII. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Philippe_Hurault_de_Cheverny_-_ch%C3%A2teau_de_Beauregard.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## Qué dice la carta, en español y en inglés
 
@@ -255,3 +302,4 @@ Los análisis se escribieron y ejecutaron con ayuda de Claude (Anthropic) como a
 - **Código** (`analisis/`): [MIT](LICENSE).
 - **Informes, textos, figuras y resultados:** [CC BY 4.0](LICENSE-CC-BY-4.0.md).
 - **Fotografías:** Biblioteca Nacional de España, CC BY 4.0.
+- **Retratos:** Wikimedia Commons, cada uno con la licencia que se indica en [su apartado](#contexto-histórico-y-personajes).

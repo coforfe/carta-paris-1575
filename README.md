@@ -6,7 +6,7 @@
 
 > **Status: the key has been found and the letter reads as continuous text.** It was drawn from another letter by the same author, which survives with a transcription of the time, and tested on a passage that had been set aside. Seven doubtful signs remain, along with what the margin hides. It still needs review by a human expert. [The reading is here](lectura_carta_1575.en.md).
 
-**Go to:** [What it says](#what-the-letter-says-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What comes next](#what-comes-next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
+**Go to:** [Context and people](#historical-context-and-people) · [What it says](#what-the-letter-says-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What comes next](#what-comes-next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
 ## Executive summary
 
@@ -36,6 +36,53 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 - **How often the transcription is wrong.** The same reader, a Claude model, made it and rechecked it.
 
 It is a sister project of the London letters of [1687](https://github.com/coforfe/carta-londres-1687) and [1624](https://github.com/coforfe/carta-londres-1624), the [Voynich manuscript tests](https://github.com/coforfe/voynich-decipherment-tests) and the [Libro Mudo of the Sacromonte](https://github.com/coforfe/libro-mudo-sacromonte).
+
+<!-- contexto -->
+## Historical context and people
+
+**Why it was written.** France was in its fifth war of religion. In September the Duke of Alençon, younger brother of King Henry III, had fled the court and put himself at the head of the malcontents. Meanwhile troops were coming in from Germany.
+
+**What was worrying them.** That the Queen Mother might reconcile her sons through an agreement harmful to Philip II. With France at peace, its king could step in at Genoa, which was vital to Spain. “The name of agreement troubles me, and not a little,” writes Zúñiga. The truce came in November.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Portrait of Don John of Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/John_of_Austria">Don John of Austria</a></b><br>recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Catarina_de%27_Medici_Uffizi.jpg"><img src="docs/img/retratos/1575_paris_catalina_de_medicis.jpg" width="110" alt="Portrait of Catherine de' Medici"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Catherine_de%27_Medici">Catherine de' Medici</a></b><br>the queen mother, years earlier</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Quesnel_Henry_III_of_France_in_Polish_hat.jpg"><img src="docs/img/retratos/1575_paris_enrique_iii.jpg" width="110" alt="Portrait of Henry III"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Henry_III_of_France">Henry III</a></b><br>King of France</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fd%27Alen%C3%A7on.jpg"><img src="docs/img/retratos/1575_paris_duque_de_alencon.jpg" width="110" alt="Portrait of The Duke of Alençon"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Francis,_Duke_of_Anjou">The Duke of Alençon</a></b><br>the rebel brother</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Clouet-montmorencyfran%C3%A7ois.jpg"><img src="docs/img/retratos/1575_paris_mariscal_de_montmorency.jpg" width="110" alt="Portrait of Marshal Montmorency"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Fran%C3%A7ois_de_Montmorency,_2nd_Duke_of_Montmorency">Marshal Montmorency</a></b><br>in prison</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Birague-Ren%C3%A9.jpg"><img src="docs/img/retratos/1575_paris_birague.jpg" width="110" alt="Portrait of Birague"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Ren%C3%A9_de_Birague">Birague</a></b><br>counsellor</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Albert-de-Gondi.jpg"><img src="docs/img/retratos/1575_paris_retz.jpg" width="110" alt="Portrait of Retz"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Albert_de_Gondi">Retz</a></b><br>counsellor</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Philippe_Hurault_de_Cheverny_-_ch%C3%A2teau_de_Beauregard.jpg"><img src="docs/img/retratos/1575_paris_cheverny.jpg" width="110" alt="Portrait of Cheverny"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philippe_Hurault_de_Cheverny">Cheverny</a></b><br>counsellor</sub></td>
+</tr>
+</table>
+
+- *Writer:* **Diego de Zúñiga**, Philip II's ambassador in France. He is not the Zúñiga of the Rome letter.
+- *Recipient:* **[Don John of Austria](https://en.wikipedia.org/wiki/John_of_Austria)**.
+- *Mentioned:* **[Catherine de' Medici](https://en.wikipedia.org/wiki/Catherine_de%27_Medici)**, the Queen Mother; the **[Duke of Alençon](https://en.wikipedia.org/wiki/Francis,_Duke_of_Anjou)**; **[Henry III](https://en.wikipedia.org/wiki/Henry_III_of_France)**; **[Marshal Montmorency](https://en.wikipedia.org/wiki/Fran%C3%A7ois_de_Montmorency,_2nd_Duke_of_Montmorency)**, imprisoned on Alençon's account; and the counsellors Alençon wants removed: **[Birague](https://en.wikipedia.org/wiki/Ren%C3%A9_de_Birague)**, **[Retz](https://en.wikipedia.org/wiki/Albert_de_Gondi)** and **[Cheverny](https://en.wikipedia.org/wiki/Philippe_Hurault_de_Cheverny)**.
+
+*Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
+
+<details><summary><b>Portraits: artists, dates and licences</b></summary>
+
+The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Not all of them are from the time of the letter. Artist, date and identification are those given by Commons.
+
+- **Don John of Austria:** Alonso Sánchez Coello, 1567. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg)
+- **Catherine de' Medici:** attributed to Germain Le Mannier, 1547-1559. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Catarina_de%27_Medici_Uffizi.jpg)
+- **Henry III:** attributed to Étienne Dumonstier, about 1580-1586. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quesnel_Henry_III_of_France_in_Polish_hat.jpg)
+- **The Duke of Alençon:** anonymous, 1572. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fd%27Alen%C3%A7on.jpg)
+- **Marshal Montmorency:** school of François Clouet, about 1557. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Clouet-montmorencyfran%C3%A7ois.jpg)
+- **Birague:** anonymous, 18th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Birague-Ren%C3%A9.jpg)
+- **Retz:** Jean de Court, second half of the 16th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Albert-de-Gondi.jpg)
+- **Cheverny:** French, anonymous, 17th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Philippe_Hurault_de_Cheverny_-_ch%C3%A2teau_de_Beauregard.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## What the letter says, in Spanish and English
 
@@ -257,3 +304,4 @@ The analyses were written and run with the help of Claude (Anthropic) as a progr
 - **Code** (`analisis/`): [MIT](LICENSE).
 - **Reports, texts, figures and results:** [CC BY 4.0](LICENSE-CC-BY-4.0.md).
 - **Photographs:** Biblioteca Nacional de España, CC BY 4.0.
+- **Portraits:** Wikimedia Commons, each under the licence given in [its section](#historical-context-and-people).
