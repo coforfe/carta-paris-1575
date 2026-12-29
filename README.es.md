@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-**Parte de la serie [Cartas en clave, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1575-paris).
+**Parte de la serie [Cartas en clave, 1524-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1575-paris).
 
 > **Estado: la clave está encontrada y la carta se lee de corrido.** Se sacó de otra carta del mismo autor, que conserva una transcripción de la época, y se comprobó en un trozo guardado aparte. Quedan siete signos dudosos y lo que tapa el margen. Falta que la revise una persona experta. [Aquí está la lectura](lectura_carta_1575.md).
 
